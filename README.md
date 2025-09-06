@@ -1,16 +1,44 @@
-## Hi there 👋
 
-<!--
-**edafe-u-osagie/edafe-u-osagie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Edafe Urhukpeoghene Osagie  
 
-Here are some ideas to get you started:
+🎯 **Computer Science student | Aspiring Network Engineer**  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about networking, problem-solving, and building scalable systems.  
+
+---
+
+## ⚡ About Me  
+- 🏫 Computer Science student (Nigeria)  
+- 🌍 Interested in Networking, Cybersecurity, and Cloud Infrastructure  
+- 📡 Hands-on with Cisco Packet Tracer, Subnetting, Routing, and ACLs  
+- ✍️ Interested in problem-solving, and making things easy 
+- 📖 Lifelong learner, balancing school + personal growth  
+
+---
+
+## 🔧 Tech Stack & Tools  
+- **Networking:** Cisco Packet Tracer, Wireshark, GNS3 (learning)  
+- **Programming:** Python (beginner–intermediate)  
+- **Tools:** Git, VS Code  
+
+---
+
+## 📂 Featured CCNA Projects  
+- 🔀 **VLANs & Inter-VLAN Routing** — Router-on-a-stick, trunking, ACLs   → [Repo link soon]  
+- 🔒 **Small Business Setup** → [Repo link soon]  
+- 🌐 **WAN Branch Office Setup** → [Repo link soon]  
+
+---
+
+## 🎯 Current Goal  
+It's to **earn my CCNA certification**, build my portfolio, and break into the tech industry with real-world networking skills.  
+
+---
+
+## 📫 Connect With Me  
+- GitHub: [edafe-u-osagie](https://github.com/edafe-u-osagie)  
+-
+
+
+---
+
